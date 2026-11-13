@@ -102,4 +102,8 @@ python3 -m streamlit run app/streamlit_app.py
 =======
 # QA-Test-case-Generator-RAG-Based-Chatbot
 It will generate Test Scenarios, Test cases and summarize the Acceptance criteria
->>>>>>> c30eeff6ed0381b695a28e1e8b90e995a7186f5c
+
+Author
+
+Sindha Hasnal Kareem A
+
