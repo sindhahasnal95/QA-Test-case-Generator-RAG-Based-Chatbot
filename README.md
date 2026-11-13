@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# Introlligent QA Chat Assistant
+# QA Chat Assistant
 
 An AI-powered **Retrieval-Augmented Generation (RAG)** Assistant engineered for Software Testing and Quality Assurance teams. 
 Built with **LangChain**, **FAISS**, **Streamlit**, and **OpenAI / Google Gemini**, it transforms Acceptance Criteria (AC), requirements, and project documentation 
