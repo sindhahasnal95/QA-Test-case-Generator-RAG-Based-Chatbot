@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Introlligent QA Chat Assistant
 
 An AI-powered **Retrieval-Augmented Generation (RAG)** Assistant engineered for Software Testing and Quality Assurance teams. 
@@ -98,3 +99,7 @@ python3 -m streamlit run app/streamlit_app.py
    * Click the **`📥 Download Test Cases (.xlsx)`** button below the generated response to export a structured spreadsheet with `Test Scenario`, `Test Steps`, and `Expected Result` columns.
 3. **Monitor Vector DB & Semantic Cache ROI:**
    * Use the right-side **📊 Knowledge Base Tracker** and **⚡ Semantic Knowledge Base Tracker** panels to view vector counts, cache hit rates, token savings, and reset either database at any time.
+=======
+# QA-Test-case-Generator-RAG-Based-Chatbot
+It will generate Test Scenarios, Test cases and summarize the Acceptance criteria
+>>>>>>> c30eeff6ed0381b695a28e1e8b90e995a7186f5c
