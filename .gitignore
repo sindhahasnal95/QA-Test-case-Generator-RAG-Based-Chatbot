@@ -1,0 +1,27 @@
+# Environment Variables & Secrets
+config/.env
+.env
+
+# Virtual Environments
+rag312/
+.venv/
+venv/
+env/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Uploaded User Documents & Local Vector Stores
+data/uploaded_docs/*
+!data/uploaded_docs/.gitkeep
+vectorstores/openai_faiss_index/*
+vectorstores/faiss_index/*
+vectorstores/semantic_cache/*
+
+# IDE & OS Files
+.idea/
+.vscode/
+.DS_Store
+*.swp
